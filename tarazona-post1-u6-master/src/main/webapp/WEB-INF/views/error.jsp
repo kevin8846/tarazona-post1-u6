@@ -1,6 +1,5 @@
 <%--
   Created by IntelliJ IDEA.
-  User: SOLEDAD
   Date: 11/05/2026
   Time: 4:40 p. m.
   To change this template use File | Settings | File Templates.
